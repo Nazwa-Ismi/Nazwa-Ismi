@@ -14,6 +14,8 @@ I want to make interfaces that feel interactive, never boring, and make people w
 
 <p align="center"><img src="https://streak-stats.demolab.com?user=Nazwa-Ismi&background=501313&border=E24B4A&stroke=E24B4A&ring=E24B4A&fire=F09595&currStreakNum=FCEBEB&sideNums=FCEBEB&currStreakLabel=F7C1C1&sideLabels=F7C1C1&dates=F09595&border_radius=0" alt="Contributions, current streak and longest streak"></p>
 
+<p align="center"><img src="https://ghchart.rshah.org/A32D2D/Nazwa-Ismi" alt="Contribution graph for the last year" width="100%"></p>
+
 <img src="title-inventory.svg" alt="Inventory" height="32">
 
 **Design**<br>
@@ -31,11 +33,9 @@ I want to make interfaces that feel interactive, never boring, and make people w
 **Database**<br>
 ![MySQL](https://img.shields.io/badge/MySQL-A32D2D?style=for-the-badge)
 
-<img src="title-quest.svg" alt="Quest log" height="32">
-
-| Quest | Project | My role |
-|---|---|---|
-| Main quest | [your project name] | [what you did] |
-| Co-op quest | [team project name] | [what you did] |
+**Contact**<br>
+[![Email](https://img.shields.io/badge/Email-A32D2D?style=for-the-badge)](mailto:nazwaismizaliyanti@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A32D2D?style=for-the-badge)](https://www.linkedin.com/in/nazwa-ismi-zaliyanti)
+[![Instagram](https://img.shields.io/badge/Instagram-A32D2D?style=for-the-badge)](https://www.instagram.com/nazuzu.19)
 
 <p align="center"><b>Thanks for visiting! ♥</b></p>
