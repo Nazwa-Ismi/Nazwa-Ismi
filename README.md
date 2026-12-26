@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Nazwa - designing screens you won't get bored of" width="100%"></p>
+<p align="center"><img src="banner-v2.svg" alt="Nazwa - designing screens you won't get bored of" width="100%"></p>
 
 <img src="title-about.svg" alt="About me" height="32">
 
