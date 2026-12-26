@@ -2,9 +2,9 @@
 
 <img src="title-about.svg" alt="About me" height="32">
 
-My story started in **Visual Communication Design** at vocational high school. Now I study **Computer Science** at Universitas Negeri Jakarta, and I'm leveling up in **UI/UX**.
+Bridging two worlds: **Visual Communication Design** from vocational high school and **Computer Science** at University.
 
-I want to make interfaces that feel interactive, never boring, and make people want to stay a little longer.
+Focused on deepening UI/UX, design—pairing clear, effortless usability with interfaces that feel interactive, never boring, and worth staying a little longer for. On the side, exploring web development to understand how designs come to life in code, and leaning into game design out of curiosity for how players think and interact.
 
 <img src="title-map.svg" alt="World map" height="32">
 
