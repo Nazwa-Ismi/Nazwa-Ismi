@@ -1,16 +1,41 @@
-## Hi there 👋
+<p align="center"><img src="banner.svg" alt="Nazwa - designing screens you won't get bored of" width="100%"></p>
 
-<!--
-**Nazwa-Ismi/Nazwa-Ismi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="title-about.svg" alt="About me" height="32">
 
-Here are some ideas to get you started:
+My story started in **Visual Communication Design** at vocational high school. Now I study **Computer Science** at Universitas Negeri Jakarta, and I'm leveling up in **UI/UX**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I want to make interfaces that feel interactive, never boring, and make people want to stay a little longer.
+
+<img src="title-map.svg" alt="World map" height="32">
+
+<img src="world-map.svg" alt="Visual design cleared, UI/UX now, web dev and game design still locked" width="100%">
+
+<img src="title-stats.svg" alt="Player stats" height="32">
+
+<p align="center"><img src="https://streak-stats.demolab.com?user=Nazwa-Ismi&background=501313&border=E24B4A&stroke=E24B4A&ring=E24B4A&fire=F09595&currStreakNum=FCEBEB&sideNums=FCEBEB&currStreakLabel=F7C1C1&sideLabels=F7C1C1&dates=F09595&border_radius=0" alt="Contributions, current streak and longest streak"></p>
+
+<img src="title-inventory.svg" alt="Inventory" height="32">
+
+**Design**<br>
+![Figma](https://img.shields.io/badge/Figma-A32D2D?style=for-the-badge) ![Illustrator](https://img.shields.io/badge/Illustrator-A32D2D?style=for-the-badge) ![Photoshop](https://img.shields.io/badge/Photoshop-A32D2D?style=for-the-badge) ![After Effects](https://img.shields.io/badge/After_Effects-A32D2D?style=for-the-badge) ![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-A32D2D?style=for-the-badge)
+
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-A32D2D?style=for-the-badge) ![C++](https://img.shields.io/badge/C++-A32D2D?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-A32D2D?style=for-the-badge) ![PHP](https://img.shields.io/badge/PHP-A32D2D?style=for-the-badge)
+
+**Frontend**<br>
+![HTML](https://img.shields.io/badge/HTML-A32D2D?style=for-the-badge) ![CSS](https://img.shields.io/badge/CSS-A32D2D?style=for-the-badge)
+
+**Backend Framework**<br>
+![Laravel](https://img.shields.io/badge/Laravel-A32D2D?style=for-the-badge)
+
+**Database**<br>
+![MySQL](https://img.shields.io/badge/MySQL-A32D2D?style=for-the-badge)
+
+<img src="title-quest.svg" alt="Quest log" height="32">
+
+| Quest | Project | My role |
+|---|---|---|
+| Main quest | [your project name] | [what you did] |
+| Co-op quest | [team project name] | [what you did] |
+
+<p align="center"><b>Thanks for visiting! ♥</b></p>
